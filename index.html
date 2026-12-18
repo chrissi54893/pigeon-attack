@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Pigeon Attack 8.2 Mobile</title><style>body{margin:0;background:linear-gradient(145deg,#101d30,#263e52);color:white;font-family:system-ui;text-align:center}h1{margin:12px 0 4px}canvas{display:block;width:min(96vw,1000px);margin:12px auto;background:#8ad6f5;border:3px solid #d5e6f0;box-shadow:0 16px 55px #0008;border-radius:12px;touch-action:none}p{margin:8px}button{padding:12px 22px;font-size:18px;border:0;border-radius:10px;cursor:pointer;background:#ffdc54;font-weight:800}</style><h1 style="letter-spacing:3px;text-shadow:0 3px 12px #0008">🕊️ PIGEON ATTACK 8.2 💩</h1><p style="color:#b9d6e5;font-size:13px;letter-spacing:2px">CITY FLIGHT · SEMI-REALISTIC EDITION</p><p>Fliegen: ← → oder A/D · Höhe: ↑ ↓ oder W/S · Abwerfen: Leertaste · Neustart: R</p><canvas id="game" width="960" height="540"></canvas><p id="status">Triff die Köpfe, aber verschone Jäger, Polizei, Sanitäter und Reinigung!</p><button id="drop">💩 ABWERFEN</button>
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Pigeon Attack 8.3 Mobile</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#102c40"><style>body{margin:0;background:linear-gradient(145deg,#101d30,#263e52);color:white;font-family:system-ui;text-align:center}h1{margin:12px 0 4px}canvas{display:block;width:min(96vw,1000px);margin:12px auto;background:#8ad6f5;border:3px solid #d5e6f0;box-shadow:0 16px 55px #0008;border-radius:12px;touch-action:none}p{margin:8px}button{padding:12px 22px;font-size:18px;border:0;border-radius:10px;cursor:pointer;background:#ffdc54;font-weight:800}</style><h1 style="letter-spacing:3px;text-shadow:0 3px 12px #0008">🕊️ PIGEON ATTACK 8.3 💩</h1><p style="color:#b9d6e5;font-size:13px;letter-spacing:2px">CITY FLIGHT · SEMI-REALISTIC EDITION</p><p>Fliegen: ← → oder A/D · Höhe: ↑ ↓ oder W/S · Abwerfen: Leertaste · Neustart: R</p><canvas id="game" width="960" height="540"></canvas><p id="status">Triff die Köpfe, aber verschone Jäger, Polizei, Sanitäter und Reinigung!</p><button id="drop">💩 ABWERFEN</button>
 <div id="mobileControls" aria-label="Touch-Steuerung">
  <div id="joystick" aria-label="Virtueller Joystick"><div id="stick"></div><span class="joy-label">FLIEGEN</span></div>
  <div class="rightControls"><button id="mobileDrop" aria-label="Abwerfen">💩<small>ABWERFEN</small></button><button id="mobileRestart" aria-label="Neustart">↻<small>NEUSTART</small></button></div>
@@ -12,11 +12,11 @@ html,body{overscroll-behavior:none;touch-action:none}body{min-height:100dvh}#mob
  h1,body>p,body>#drop{display:none!important}
  canvas{position:fixed;left:0;top:0;width:100vw;width:100dvw;height:100vh;height:100dvh;max-width:none;object-fit:fill;margin:0;border:0;border-radius:0;box-shadow:none;touch-action:none}
  #mobileControls{display:flex;position:fixed;inset:0;pointer-events:none;z-index:10;align-items:flex-end;justify-content:space-between;padding:0 max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));box-sizing:border-box}
- #joystick{position:relative;width:clamp(84px,24dvh,132px);height:clamp(84px,24dvh,132px);border:3px solid #ffffff90;background:#0d2b48a3;border-radius:50%;box-shadow:0 0 0 5px #0002,inset 0 0 20px #0006;pointer-events:auto;touch-action:none;flex-shrink:0}
+ #joystick{display:none!important;position:relative;width:clamp(84px,24dvh,132px);height:clamp(84px,24dvh,132px);border:3px solid #ffffff90;background:#0d2b48a3;border-radius:50%;box-shadow:0 0 0 5px #0002,inset 0 0 20px #0006;pointer-events:auto;touch-action:none;flex-shrink:0}
  #stick{position:absolute;left:50%;top:50%;width:46%;height:46%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 30% 25%,#dcebf5,#5b92b4);box-shadow:0 4px 12px #0008;border:2px solid #fff9;box-sizing:border-box}
  .joy-label{position:absolute;bottom:-13px;left:0;right:0;font-size:9px;font-weight:900;letter-spacing:1px;color:#fff;text-shadow:0 2px 3px #000}
  .rightControls{pointer-events:auto;display:flex;align-items:flex-end;gap:8px}
- #mobileDrop{width:clamp(84px,24dvh,132px);height:clamp(84px,24dvh,132px);border-radius:50%;border:4px solid #fff8;background:radial-gradient(circle at 35% 20%,#fff6b8,#e8a82d);box-shadow:0 8px 20px #0008;font-size:clamp(30px,8dvh,48px);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0;touch-action:none}
+ #mobileDrop{width:clamp(66px,18dvh,92px);height:clamp(66px,18dvh,92px);border-radius:50%;border:4px solid #fff8;background:radial-gradient(circle at 35% 20%,#fff6b8,#e8a82d);box-shadow:0 8px 20px #0008;font-size:clamp(30px,8dvh,48px);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0;touch-action:none}
  #mobileRestart{height:48px;width:55px;border-radius:12px;background:#102c40dc;color:white;border:1px solid #fff7;font-size:24px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
  .rightControls small{font-size:9px;font-weight:900;letter-spacing:.5px}
  #fullscreen{top:max(5px,env(safe-area-inset-top));right:max(5px,env(safe-area-inset-right));padding:5px 8px;font-size:11px}
@@ -24,7 +24,7 @@ html,body{overscroll-behavior:none;touch-action:none}body{min-height:100dvh}#mob
  .rotateCard{max-width:340px}.rotateCard h2{margin:8px}.rotateCard p{font-size:14px}.rotateCard button{font-size:14px;margin:6px;padding:10px}
 }
 @media (orientation:portrait) and (hover:none) and (pointer:coarse){#rotateHint:not(.dismissed){display:flex}}
-@media (orientation:landscape) and (max-height:430px){#mobileControls{padding-bottom:8px}#joystick{width:86px;height:86px}#mobileDrop{width:86px;height:86px}#mobileRestart{height:42px}}
+@media (orientation:landscape) and (max-height:430px){#mobileControls{padding-bottom:8px}#joystick{width:86px;height:86px}#mobileDrop{width:74px;height:74px}#mobileRestart{height:42px}}
 </style><script>
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),status=document.getElementById('status');const W=960,H=540;let keys={},bird,people,drops,score,time,over,spawn,flash,last=performance.now(),camera=0,travel=0,clouds=[],ammo=5,reload=0,cooldown=0,misses=0,hits=0,streak=0,best=0,hunters=[],protectedPeople=[],bullets=[],health=3,hunterTimer=8,protectedTimer=4,invincible=0,policeShots=0;const rand=(a,b)=>a+Math.random()*(b-a),colors=['#e76564','#ffcd46','#397ec2','#aa66bc','#49a890','#e98845'];
 try{best=Number(localStorage.getItem('pigeon-best-v4'))||0}catch(e){}function reset(){hunters=[];protectedPeople=[];bullets=[];health=3;hunterTimer=8;protectedTimer=4;invincible=0;policeShots=0;ammo=5;reload=0;cooldown=0;misses=0;hits=0;streak=0;bird={x:390,y:110,flap:0};people=[];drops=[];score=0;time=75;over=false;spawn=.1;flash=[];camera=0;travel=0;clouds=Array.from({length:15},(_,i)=>({x:i*210+rand(0,100),y:rand(55,180),s:rand(.6,1.3)}));last=performance.now()}reset();
@@ -95,7 +95,7 @@ function frame(t){let dt=Math.min((t-last)/1000,.04);last=t;if(window.mobilePaus
  restart.addEventListener('click',()=>reset());
  document.getElementById('dismissRotate').addEventListener('click',()=>(rotate.classList.add('dismissed'),syncOrientation()));
  async function fullscreen(){try{if(!document.fullscreenElement&&document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();if(screen.orientation?.lock)await screen.orientation.lock('landscape').catch(()=>{});}catch(e){}}
- document.getElementById('fullscreen').addEventListener('click',fullscreen);
+ document.getElementById('fullscreen').addEventListener('click',()=>{if(!document.documentElement.requestFullscreen){alert('Für echtes Vollbild auf dem iPhone: In Safari auf Teilen tippen → Zum Home-Bildschirm → Hinzufügen. Danach Pigeon Attack über das neue Symbol starten.');return;}fullscreen()});
  document.getElementById('tryFullscreen').addEventListener('click',fullscreen);
  document.addEventListener('touchmove',e=>{if(e.target.closest('#mobileControls'))e.preventDefault()},{passive:false});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopJoy();last=performance.now()});
@@ -105,28 +105,41 @@ function frame(t){let dt=Math.min((t-last)/1000,.04);last=t;if(window.mobilePaus
 @media (hover:none) and (pointer:coarse), (max-width:760px){
  html,body{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;overflow:hidden!important;margin:0!important;padding:0!important;background:#091724!important}
  #game{position:fixed!important;inset:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;max-width:none!important;max-height:none!important;object-fit:contain!important;z-index:1!important}
- #mobileControls{z-index:15!important;align-items:flex-end!important;padding-top:env(safe-area-inset-top)!important}
+ #mobileControls{z-index:15!important;align-items:flex-end!important;padding-top:env(safe-area-inset-top)!important;padding-bottom:max(12px,env(safe-area-inset-bottom))!important}
  #fullscreen{z-index:17!important}
  #rotateHint{z-index:30!important}
 }
 </style>
+<style id="edge-to-edge-v83">
+@media (hover:none) and (pointer:coarse), (max-width:760px){
+ #game{left:0!important;top:0!important;width:100vw!important;width:100dvw!important;height:100vh!important;height:100dvh!important;object-fit:fill!important}
+ #fullscreen{right:max(10px,env(safe-area-inset-right))!important;top:max(8px,env(safe-area-inset-top))!important}
+ #mobileDrop{font-size:30px!important}
+ #mobileDrop small{font-size:8px!important}
+ #mobileRestart{height:40px!important;width:45px!important;font-size:20px!important}
+ #mobileControls:before{content:'LINKS ZIEHEN = FLIEGEN';position:absolute;left:max(14px,env(safe-area-inset-left));bottom:max(15px,env(safe-area-inset-bottom));font-size:10px;font-weight:800;letter-spacing:.5px;color:#fff;text-shadow:0 2px 4px #000;pointer-events:none}
+}
+</style>
 <script>
-/* Maintain original 960x540 drawing coordinates while fitting the whole scene. */
+/* Left-side drag steering; avoids the oversized joystick and supports multitouch. */
 (function(){
- const c=document.getElementById('game');
- function fit(){
-  if(!matchMedia('(hover:none) and (pointer:coarse), (max-width:760px)').matches){c.style.removeProperty('width');c.style.removeProperty('height');c.style.removeProperty('left');c.style.removeProperty('top');return;}
-  const vv=window.visualViewport;
-  const w=vv?vv.width:innerWidth,h=vv?vv.height:innerHeight;
-  const offsetX=vv?vv.offsetLeft:0,offsetY=vv?vv.offsetTop:0;
-  const scale=Math.min(w/960,h/540);
-  c.style.setProperty('width',960*scale+'px','important');
-  c.style.setProperty('height',540*scale+'px','important');
-  c.style.setProperty('left',(offsetX+(w-960*scale)/2)+'px','important');
-  c.style.setProperty('top',(offsetY+(h-540*scale)/2)+'px','important');
- }
- addEventListener('resize',fit);addEventListener('orientationchange',()=>{fit();requestAnimationFrame(fit)});
- if(window.visualViewport){visualViewport.addEventListener('resize',fit);visualViewport.addEventListener('scroll',fit)}
- fit();
+ const c=document.getElementById('game');let pointer=null,lastX=0,lastY=0;
+ function release(){pointer=null;keys.arrowleft=keys.arrowright=keys.arrowup=keys.arrowdown=false}
+ c.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='mouse')return;
+  if(e.clientX>innerWidth*.58||pointer!==null)return;
+  e.preventDefault();pointer=e.pointerId;lastX=e.clientX;lastY=e.clientY;
+  try{c.setPointerCapture(pointer)}catch(err){}
+ });
+ c.addEventListener('pointermove',e=>{
+  if(e.pointerId!==pointer)return;e.preventDefault();
+  const dx=e.clientX-lastX,dy=e.clientY-lastY;
+  // Dragging directly moves the bird, making precise aiming easier on phones.
+  bird.x=Math.max(55,Math.min(830,bird.x+dx*960/innerWidth));
+  bird.y=Math.max(55,Math.min(295,bird.y+dy*540/innerHeight));
+  lastX=e.clientX;lastY=e.clientY;
+ });
+ ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>c.addEventListener(ev,e=>{if(e.pointerId===pointer)release()}));
+ addEventListener('blur',release);
 })();
 </script></html>
